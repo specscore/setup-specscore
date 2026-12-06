@@ -1,10 +1,10 @@
 # setup-specscore
 
-[![Watch the SpecScore product video](assets/product-video-play.svg)](https://youtu.be/dvYYsFzfDlk)
+[![Watch the SpecsCore product video](assets/product-video-play.svg)](https://youtu.be/dvYYsFzfDlk)
 
-[Watch the SpecScore product video](https://youtu.be/dvYYsFzfDlk)
+[Watch the SpecsCore product video](https://youtu.be/dvYYsFzfDlk)
 
-Install a released [SpecScore CLI](https://github.com/specscore/specscore-cli) binary on a GitHub Actions runner. The action installs only; run checks in a separate step. Go is not required.
+Install a released [SpecsCore CLI](https://github.com/specscore/specscore-cli) binary on a GitHub Actions runner. The action installs only; run checks in a separate step. Go is not required.
 
 ```yaml
 steps:
@@ -21,4 +21,4 @@ The vendored installers are based on specscore-cli commit `3f47e688085ed6afdb358
 
 ## License
 
-The setup action's original code is licensed under MIT; see [LICENSE](LICENSE). The vendored installer and test scripts in `scripts/` originate in the Apache-2.0-licensed SpecScore CLI; see [its license](third_party/specscore-cli/LICENSE). Action-specific modifications are described above.
+The setup action's original code is licensed under MIT; see [LICENSE](LICENSE). The vendored installer and test scripts in `scripts/` originate in the Apache-2.0-licensed SpecsCore CLI; see [its license](third_party/specscore-cli/LICENSE). Action-specific modifications are described above.
