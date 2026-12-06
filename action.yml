@@ -1,8 +1,8 @@
-name: Setup SpecScore
-description: Install a released SpecScore CLI binary
+name: Setup SpecsCore
+description: Install a released SpecsCore CLI binary
 inputs:
   version:
-    description: Exact SpecScore release tag, for example v0.55.0
+    description: Exact SpecsCore release tag, for example v0.55.0
     required: true
   expected-sha256:
     description: Optional independently obtained SHA-256 of the selected archive
