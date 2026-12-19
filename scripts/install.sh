@@ -5,7 +5,7 @@
 # SpecsCore CLI installer
 #
 # Usage:
-#   curl -fsSL https://specscore.md/install/get-cli | sh
+#   curl -fsSL https://specscore.org/install/get-cli | sh
 #
 # Environment variables:
 #   SPECSCORE_VERSION      Version tag to install (default: latest)
